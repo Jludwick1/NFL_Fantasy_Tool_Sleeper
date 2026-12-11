@@ -28,7 +28,7 @@ Built for half-PPR leagues with custom scoring. Designed for real-time use durin
 
 ## Project Structure
 
-```
+
 .
 ├── app.py                  # Streamlit draft board (main entry point)
 ├── rankings.py             # Core ranking model (VORP, scarcity, opportunity, OL)
@@ -44,7 +44,6 @@ Built for half-PPR leagues with custom scoring. Designed for real-time use durin
 ├── projections_2026.csv    # External projections
 ├── 2025_top150_scoring.xlsx
 └── 2026_draft_rankings.xlsx
-```
 
 ## Setup
 
