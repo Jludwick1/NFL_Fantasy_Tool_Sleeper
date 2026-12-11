@@ -1,4 +1,3 @@
-Here's a complete, professional `README.md` tailored to your project. Copy it into the root of your repo (replace any existing one or create the file).
 
 ```markdown
 # NFL Fantasy Draft Tool (Sleeper)
