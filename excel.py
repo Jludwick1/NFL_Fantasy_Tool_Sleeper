@@ -27,7 +27,7 @@ df = con.execute("""
     ORDER BY rank
 """).df()
 
-out = Path("/Users/jaredludwick/Documents/2026_draft_rankings.xlsx")
+out = Path("2026_draft_rankings_export.xlsx")
 
 with pd.ExcelWriter(out, engine="openpyxl") as writer:
     df.to_excel(writer, index=False, sheet_name="rankings")
