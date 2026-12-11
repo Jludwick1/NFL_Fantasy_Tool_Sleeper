@@ -13,7 +13,6 @@ CREATE TABLE IF NOT EXISTS players (
     player_id VARCHAR PRIMARY KEY,
     full_name VARCHAR,
     position VARCHAR,
-    pos_rank VARCHAR,
     team VARCHAR,
 );
 
