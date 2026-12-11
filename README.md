@@ -1,6 +1,3 @@
-
-
-```markdown
 # NFL Fantasy Draft Tool (Sleeper)
 
 A local Streamlit application that builds a custom, league-calibrated fantasy football draft board. It pulls data from the Sleeper API and nflverse, computes opportunity-adjusted projections and VORP with positional scarcity, and provides a live draft interface with injury overlays and dynamic re-ranking.
@@ -28,7 +25,7 @@ Built for half-PPR leagues with custom scoring. Designed for real-time use durin
 
 ## Project Structure
 
-
+```
 .
 ├── app.py                  # Streamlit draft board (main entry point)
 ├── rankings.py             # Core ranking model (VORP, scarcity, opportunity, OL)
@@ -41,9 +38,11 @@ Built for half-PPR leagues with custom scoring. Designed for real-time use durin
 ├── excel.py                # Export rankings to Excel (utility)
 ├── db.py                   # Schema creation
 ├── data/                   # Static input files (PFF OL rankings, etc.)
+│   └── pff_ol_rankings_2026.csv
 ├── projections_2026.csv    # External projections
 ├── 2025_top150_scoring.xlsx
 └── 2026_draft_rankings.xlsx
+```
 
 ## Setup
 
@@ -104,4 +103,3 @@ The draft board will open in your browser.
 ## License
 
 Personal project. Feel free to fork and adapt.
-```
