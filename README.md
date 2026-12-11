@@ -65,20 +65,7 @@ Or create a `requirements.txt` with the above packages and run `pip install -r r
 
 ### 3. Build the local database
 
-The app expects a `fantasy.duckdb` file in the project root. It is not committed (too large). Generate it by running the pipeline scripts in roughly this order:
-
-```bash
-python db.py
-python pull_sleeper.py          # loads your league scoring settings
-python pull_nflverse.py         # players + weekly stats
-python reload_players.py
-python scoring.py               # computes fantasy points with your league scoring
-python ol_proxy.py              # optional OL metrics
-python matchup.py               # optional matchup data
-python rankings.py              # builds the draft_rankings table
-```
-
-You will need a Sleeper league ID. It is currently hard-coded in `pull_sleeper.py`. Update `LEAGUE_ID` if you want to use a different league.
+The app expects a `fantasy.duckdb` file in the project root. It is not committed (too large). Generate it by running python build_db.py.
 
 ### 4. Run the app
 
