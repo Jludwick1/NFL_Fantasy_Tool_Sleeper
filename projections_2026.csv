@@ -1,0 +1,131 @@
+rank_seed,full_name,position,team,proj_games,pass_yd,pass_td,pass_int,rush_att,rush_yd,rush_td,targets,rec,rec_yd,rec_td,fum_lost,locked,note
+1,Jahmyr Gibbs,RB,DET,16.5,0,0,0,282,1425,14.8,84,69,555,3.9,1,TRUE,RB1; 3-down
+2,Bijan Robinson,RB,ATL,16.5,0,0,0,295,1480,11.2,96,76,710,3.6,1.5,TRUE,Workhorse
+3,Ja'Marr Chase,WR,CIN,16.5,0,0,0,3,16,0.1,178,120,1495,10.4,1,TRUE,WR1
+4,Puka Nacua,WR,LAR,15.5,0,0,0,12,85,1.1,162,120,1560,9.2,1,TRUE,Psoas mild; Week1
+5,Jaxon Smith-Njigba,WR,SEA,16.5,0,0,0,5,28,0.1,155,112,1580,9.5,1,TRUE,Target hog
+6,Amon-Ra St. Brown,WR,DET,16.5,0,0,0,3,12,0,165,116,1385,10.3,0.5,TRUE,Floor WR1
+7,Jonathan Taylor,RB,IND,15.9,0,0,0,310,1480,13.2,52,43,345,1.6,1.5,TRUE,Bellcow
+8,Christian McCaffrey,RB,SF,13.5,0,0,0,255,1050,8.5,105,82,720,4.8,1.2,TRUE,Tightness; ~13.5g
+9,James Cook,RB,BUF,16,0,0,0,275,1380,10.5,42,35,295,2,2,TRUE,Featured
+10,Ashton Jeanty,RB,LV,16,0,0,0,275,1140,8.2,72,58,420,3.4,1.2,TRUE,2nd-yr RB1
+11,CeeDee Lamb,WR,DAL,16,0,0,0,3,15,0.1,148,98,1310,7.8,0.4,TRUE,Volume
+12,Justin Jefferson,WR,MIN,16,0,0,0,2,8,0.1,155,102,1340,7.5,0.4,TRUE,Market WR1/2
+13,Chase Brown,RB,CIN,15.5,0,0,0,235,1050,8,82,65,440,4.2,1.2,TRUE,Lead role
+14,Kenneth Walker III,RB,KC,15.5,0,0,0,255,1180,9,58,46,360,1.5,1,TRUE,KC lead
+15,Saquon Barkley,RB,PHI,15.5,0,0,0,290,1280,8.5,55,42,335,2.2,1.1,TRUE,Age watch
+16,De'Von Achane,RB,MIA,15,0,0,0,240,1220,6.5,82,66,500,4,1,TRUE,Efficiency
+17,Drake London,WR,ATL,16.5,0,0,0,0,0,0,155,102,1340,9,0.8,TRUE,Locked targets
+18,Omarion Hampton,RB,LAC,15.5,0,0,0,245,1080,9,65,52,360,2.2,1.1,TRUE,Lead trajectory
+19,Derrick Henry,RB,BAL,15,0,0,0,305,1520,13,22,18,170,0.8,1.6,TRUE,Age cliff
+20,Brock Bowers,TE,LV,16,0,0,0,1,5,0,145,98,1050,7.5,0.3,TRUE,TE1
+21,A.J. Brown,WR,NE,15.5,0,0,0,0,0,0,142,90,1250,8,0.4,TRUE,Mid WR1
+22,Nico Collins,WR,HOU,15.5,0,0,0,1,8,0.3,135,80,1180,7.2,0.6,TRUE,When healthy
+23,George Pickens,WR,DAL,16,0,0,0,0,0,0,128,80,1180,7.8,0.5,TRUE,Boom
+24,Rashee Rice,WR,KC,15.5,0,0,0,5,25,0,148,100,1120,9.5,0.6,TRUE,Upside
+25,Josh Allen,QB,BUF,16.5,3700,25,9,100,520,10,0,0,0,0,3,TRUE,QB1
+26,Trey McBride,TE,ARI,16.5,0,0,0,0,0,0,155,108,1070,7,0.3,TRUE,TE2
+27,Kyren Williams,RB,LAR,15.7,0,0,0,245,1140,10,42,35,250,2.2,1.4,TRUE,Committee risk
+28,Malik Nabers,WR,NYG,14.2,0,0,0,3,15,0.1,138,88,1150,7,0.5,TRUE,ACL ramp
+29,Josh Jacobs,RB,GB,14.8,0,0,0,255,1050,11,42,34,220,1.3,1.5,TRUE,Groin monitor
+30,Breece Hall,RB,NYJ,15.2,0,0,0,240,1070,6.5,52,42,370,2,1.5,TRUE,Talent
+31,Tee Higgins,WR,CIN,15.3,0,0,0,1,5,0,118,76,1020,7.5,0.6,TRUE,WR2
+32,Garrett Wilson,WR,NYJ,16,0,0,0,2,8,0,142,92,1080,6.2,0.8,TRUE,Targets
+33,Chris Olave,WR,NO,15.5,0,0,0,1,0,0,148,96,1140,7.4,0.4,TRUE,WR2
+34,Zay Flowers,WR,BAL,16,0,0,0,9,55,0.5,124,84,1160,6.2,1.2,TRUE,Ascending
+35,Lamar Jackson,QB,BAL,15.5,3380,26,8.2,118,680,3.8,0,0,0,0,3,TRUE,QB2
+36,Jalen Hurts,QB,PHI,15.8,3180,22.5,7,112,450,9,0,0,0,0,3.2,TRUE,Rush TDs
+37,Davante Adams,WR,LAR,14.8,0,0,0,0,0,0,112,68,900,8.5,0.4,TRUE,Age
+38,DK Metcalf,WR,PIT,15.4,0,0,0,0,0,0,108,66,920,6.2,0.6,TRUE,WR2/3
+39,Terry McLaurin,WR,WAS,14.6,0,0,0,0,0,0,118,72,980,6.8,0.4,TRUE,Stable
+40,DeVonta Smith,WR,PHI,16,0,0,0,1,5,0,132,86,1120,6.8,0.5,TRUE,Consistent
+41,Jeremiyah Love,RB,ARI,14.2,0,0,0,215,980,7,68,52,400,2,1.8,TRUE,Rookie RB1; high ankle
+42,Joe Burrow,QB,CIN,14.8,3980,31,10.5,42,155,1.2,0,0,0,0,2.2,TRUE,Volume
+43,Jameson Williams,WR,DET,15.8,0,0,0,7,40,0.4,105,66,1080,6.8,0.5,TRUE,Big play
+44,Courtland Sutton,WR,DEN,16,0,0,0,0,0,0,110,66,900,7,0.4,TRUE,Floor
+45,Brian Thomas Jr.,WR,JAX,15.4,0,0,0,4,25,0.3,112,64,940,5.8,0.5,TRUE,2nd-yr
+46,Mike Evans,WR,SF,13.8,0,0,0,0,0,0,108,62,860,7,0.3,TRUE,Age/hamstring
+47,Bucky Irving,RB,TB,14.4,0,0,0,230,960,6,50,40,330,2.2,1.2,TRUE,Lead emerging
+48,Drake Maye,QB,NE,16.2,4050,28.5,11,95,440,3.5,0,0,0,0,3.5,TRUE,Ascending
+49,Jayden Daniels,QB,WAS,13.6,3280,22,9.5,115,600,4,0,0,0,0,2.5,TRUE,Rush floor
+50,D'Andre Swift,RB,CHI,15.4,0,0,0,220,1020,7.5,46,35,290,1.2,1.3,TRUE,Committee
+51,Javonte Williams,RB,DAL,15.2,0,0,0,240,1100,9.5,45,33,180,1.3,1.5,TRUE,Opportunity
+52,Tetairoa McMillan,WR,CAR,15.8,0,0,0,0,0,0,132,80,1140,7,0.8,TRUE,Young WR
+53,Ladd McConkey,WR,LAC,15.6,0,0,0,2,10,0.1,118,76,980,6.4,0.4,TRUE,Slot
+54,Sam LaPorta,TE,DET,14,0,0,0,0,0,0,82,62,720,5.2,0.3,TRUE,TE3
+55,Patrick Mahomes,QB,KC,15,3620,24.5,10.5,48,240,2.4,0,0,0,0,2,TRUE,Floor
+56,Travis Etienne,RB,NO,15,0,0,0,235,980,6,58,44,330,2.8,1,TRUE,Lead if healthy
+57,George Kittle,TE,SF,12.8,0,0,0,1,2,0,75,60,700,5.4,0.2,TRUE,Achilles PUP
+58,David Montgomery,RB,DET,15.2,0,0,0,195,860,8,38,28,210,1,1.2,TRUE,TD vulture
+59,Jadarian Price,RB,SEA,14.8,0,0,0,200,860,7,35,25,200,1,1.5,TRUE,Rookie RB2
+60,Carnell Tate,WR,TEN,15.5,0,0,0,0,0,0,108,68,900,5,0.6,TRUE,Rookie WR1
+71,Jaylen Waddle,WR,DEN,15,0,0,0,2,12,0.1,115,75,990,6,0.4,TRUE,New team
+61,Alvin Kamara,RB,NO,11.5,0,0,0,110,400,2.2,42,32,210,1,0.8,TRUE,Age
+72,Rome Odunze,WR,CHI,15.4,0,0,0,1,4,0,102,64,950,7.5,0.4,TRUE,2nd-yr
+86,Christian Watson,WR,GB,14.8,0,0,0,2,8,0,98,60,920,7.2,1,FALSE,Consensus top120 add
+85,DJ Moore,WR,BUF,15.5,0,0,0,10,50,0.6,108,68,880,6.5,0.5,FALSE,Consensus top120 add
+83,Cam Skattebo,RB,NYG,14.2,0,0,0,210,860,7,52,40,310,2,1.4,FALSE,Consensus top120 add
+82,Luther Burden III,WR,CHI,14.8,0,0,0,6,30,0.2,112,74,960,5.8,0.4,FALSE,Consensus top120 add
+81,Emeka Egbuka,WR,TB,15.5,0,0,0,2,8,0,118,72,1020,7,0.4,FALSE,Consensus top120 add
+73,Makai Lemon,WR,PHI,14.5,0,0,0,2,8,0.1,85,54,720,4.5,0.5,TRUE,Rookie WR3
+92,Chris Godwin Jr.,WR,TB,14.6,0,0,0,0,0,0,98,66,760,5.2,0.4,FALSE,Consensus top120 add
+76,Calvin Ridley,WR,TEN,13.8,0,0,0,0,0,0,72,38,560,3.2,0.3,TRUE,WR3
+62,Xavier Worthy,WR,KC,15.5,0,0,0,18,95,1.2,88,52,680,4,0.5,TRUE,Speed
+63,Jordan Addison,WR,MIN,15.2,0,0,0,3,28,0.3,92,55,760,5.4,0.3,TRUE,WR3
+91,Rico Dowdle,RB,PIT,15.4,0,0,0,185,800,5.8,42,32,230,1,1,FALSE,Consensus top120 add
+96,J.K. Dobbins,RB,DEN,13.8,0,0,0,195,900,5.6,22,16,95,0.6,0.8,FALSE,Consensus top120 add
+64,Isiah Pacheco,RB,KC,14.8,0,0,0,95,380,3.2,22,16,110,0.6,0.6,TRUE,MCL Week1
+97,Michael Wilson,WR,ARI,15.6,0,0,0,0,0,0,108,66,820,4.8,0.3,FALSE,Consensus top120 add
+84,Quinshon Judkins,RB,CLE,14.6,0,0,0,255,980,7.4,38,28,200,0.8,0.9,FALSE,Consensus top120 add
+65,Mark Andrews,TE,BAL,15,0,0,0,6,25,0.4,82,55,590,6.4,0.3,TRUE,TE mid
+89,Jaylen Warren,RB,PIT,15.4,0,0,0,165,740,4.6,55,42,310,1.8,0.9,FALSE,Consensus top120 add
+66,Tyler Warren,TE,IND,15.6,0,0,0,5,12,0.4,118,78,860,5.4,0.3,TRUE,Emerging
+67,Colston Loveland,TE,CHI,15.6,0,0,0,0,0,0,118,76,890,6.4,0.3,TRUE,Young TE
+68,Jordyn Tyson,WR,NO,11.2,0,0,0,1,5,0,72,44,580,3.2,0.5,TRUE,Rookie; hamstring
+69,Rhamondre Stevenson,RB,NE,14.5,0,0,0,170,720,6.6,48,36,300,1.6,1.6,TRUE,Committee
+70,Tony Pollard,RB,TEN,15.2,0,0,0,225,980,5.2,40,30,200,0.6,1.6,TRUE,Volume flex
+74,Brock Purdy,QB,SF,14.6,3880,24.5,13.5,55,230,2,0,0,0,0,3.5,TRUE,QB2
+75,Trevor Lawrence,QB,JAX,16,3820,26,13,70,310,5.2,0,0,0,0,3.2,TRUE,Volume
+77,Jerry Jeudy,WR,CLE,15.2,0,0,0,1,5,0,88,48,620,3,0.4,TRUE,WR3
+78,Aaron Jones,RB,MIN,13.8,0,0,0,140,580,2.8,48,36,260,1.5,0.8,TRUE,Aging
+79,KC Concepcion,WR,CLE,15,0,0,0,6,30,0.2,95,58,740,3.8,0.8,TRUE,Rookie WR4
+80,Jonah Coleman,RB,DEN,14.8,0,0,0,55,220,2,16,12,80,0.4,0.3,TRUE,Rookie RB3
+87,Tucker Kraft,TE,GB,14.4,0,0,0,2,8,0.1,92,58,740,6.2,0.3,FALSE,Consensus top120 add
+88,Marvin Harrison Jr.,WR,ARI,14.4,0,0,0,0,0,0,112,66,920,5.6,0.4,FALSE,Consensus top120 add
+90,Harold Fannin Jr.,TE,CLE,15.5,0,0,0,0,0,0,112,74,790,5.2,0.7,FALSE,Consensus top120 add
+93,Kyle Pitts Sr.,TE,ATL,15.8,0,0,0,0,0,0,115,76,860,4.8,0.2,FALSE,Consensus top120 add
+94,Jonathon Brooks,RB,CAR,13.6,0,0,0,175,720,5,38,28,200,1,1.2,FALSE,Consensus top120 add
+95,Michael Pittman Jr.,WR,IND,15.8,0,0,0,0,0,0,118,78,800,4.8,0.4,FALSE,Consensus top120 add
+98,Quentin Johnston,WR,LAC,14.8,0,0,0,2,8,0,92,52,740,6.4,0.6,FALSE,Consensus top120 add
+99,Chuba Hubbard,RB,CAR,13.8,0,0,0,165,680,4.6,42,32,220,1.4,1,FALSE,Consensus top120 add
+100,Blake Corum,RB,LAR,15.6,0,0,0,155,740,5.8,16,12,80,0.3,0.6,FALSE,Consensus top120 add
+101,Alec Pierce,WR,IND,14.2,0,0,0,0,0,0,95,52,900,5.8,0.4,FALSE,Consensus top120 add
+109,Jordan Mason,RB,MIN,15.4,0,0,0,170,780,5.8,20,14,70,0.2,1,FALSE,Consensus top120 add
+102,RJ Harvey,RB,DEN,15.4,0,0,0,115,430,4.2,58,44,330,3.4,0.7,FALSE,Consensus top120 add
+114,Dalton Kincaid,TE,BUF,13.6,0,0,0,0,0,0,78,54,680,5,0.3,FALSE,Consensus top120 add
+103,Josh Downs,WR,IND,15.2,0,0,0,2,6,0,98,66,680,4,0.6,FALSE,Consensus top120 add
+116,Jared Goff,QB,DET,16.4,4280,28.5,10.5,18,40,0.3,0,0,0,0,3.5,FALSE,Consensus top120 add
+115,Matthew Stafford,QB,LAR,15.2,4050,29.5,9,20,30,0.2,0,0,0,0,2.5,FALSE,Consensus top120 add
+104,Wan'Dale Robinson,WR,TEN,15.2,0,0,0,3,12,0.1,125,80,800,3.4,0.4,FALSE,Consensus top120 add
+105,Jacory Croskey-Merritt,RB,WAS,14.4,0,0,0,170,760,6.4,18,13,90,0.3,1.6,FALSE,Consensus top120 add
+106,Stefon Diggs,WR,WAS,15.2,0,0,0,2,8,0,105,70,780,4.2,0.4,FALSE,Consensus top120 add
+107,Kyle Monangai,RB,CHI,13.4,0,0,0,150,640,4.4,26,20,165,0.4,0.6,FALSE,Consensus top120 add
+108,Travis Kelce,TE,KC,15.4,0,0,0,0,0,0,105,72,760,4.8,0.4,FALSE,Consensus top120 add
+110,Jaxson Dart,QB,NYG,15.6,3450,22.5,11,95,520,6.4,0,0,0,0,3,FALSE,Consensus top120 add
+111,Jayden Reed,WR,GB,14.6,0,0,0,11,75,0.3,92,58,710,4.6,0.4,FALSE,Consensus top120 add
+112,Rachaad White,RB,WAS,15.2,0,0,0,130,560,4.8,48,36,240,1.4,0.8,FALSE,Consensus top120 add
+113,Bo Nix,QB,DEN,16,3680,25.5,11.5,70,300,3.2,0,0,0,0,2.2,FALSE,Consensus top120 add
+117,Dallas Goedert,TE,PHI,15.2,0,0,0,0,0,0,90,64,680,6.6,0.3,FALSE,Consensus top120 add
+118,Isaiah Likely,TE,NYG,15.2,0,0,0,0,0,0,78,52,580,4,0.3,FALSE,Consensus top120 add
+119,Jake Ferguson,TE,DAL,15.8,0,0,0,0,0,0,102,72,600,5.6,1,FALSE,Consensus top120 add
+120,Kyler Murray,QB,ARI,15,3420,23,13,78,460,3.4,0,0,0,0,3.4,FALSE,Consensus top120 add
+121,Baker Mayfield,QB,TB,15.4,3720,25,13,55,340,1.4,0,0,0,0,3.2,FALSE,Consensus top120 add
+122,TreVeyon Henderson,RB,NE,15.8,0,0,0,175,820,6.6,48,34,230,1.2,0.8,FALSE,Consensus top120 add
+123,Bhayshul Tuten,RB,JAC,15.4,0,0,0,200,840,7.2,38,28,210,1.6,1.8,FALSE,Consensus top120 add
+124,Parker Washington,WR,JAC,15,0,0,0,4,12,0.1,108,62,840,5.4,0.4,FALSE,Consensus top120 add
+125,Caleb Williams,QB,CHI,16.2,3720,25.5,8.5,72,340,2.3,0,0,0,0,3,FALSE,Consensus top120 add
+126,Justin Herbert,QB,LAC,16,3850,25.5,10.5,68,380,2,0,0,0,0,2.8,FALSE,Consensus top120 add
+127,Dak Prescott,QB,DAL,16,4150,29.5,12,45,160,1.5,0,0,0,0,2.8,FALSE,Consensus top120 add
+128,Kenny Gainwell,RB,TB,15.4,0,0,0,110,480,3.6,62,48,340,1.8,0.8,FALSE,Consensus top120 add
+129,Jakobi Meyers,WR,JAC,15.4,0,0,0,4,20,0.1,108,68,780,4.8,0.6,FALSE,Consensus top120 add
+130,Chris Rodriguez Jr.,RB,JAC,14.8,0,0,0,125,520,4.8,8,6,40,0.2,0.6,FALSE,Consensus top120 add
