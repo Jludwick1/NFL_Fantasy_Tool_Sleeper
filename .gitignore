@@ -1,9 +1,7 @@
+.venv/
+nfl_dbt/target/
+nfl_dbt/logs/
 fantasy.duckdb
 .idea/
 .DS_Store
-fantasy.duckdb
-.idea/
-.DS_Store
-fantasy.duckdb
-.idea/
-.DS_Store
+

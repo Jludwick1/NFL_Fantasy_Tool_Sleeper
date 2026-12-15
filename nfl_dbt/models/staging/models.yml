@@ -1,0 +1,14 @@
+version: 2
+#null & grain testing
+models:
+  - name: stg_weekly_stats
+    data_tests:
+      - unique:
+          column_name: "player_id || '-' || season || '-' || week" #grain/duplicate test
+    columns:
+      - name: player_id
+        data_tests:
+          - not_null
+      - name: position
+        data_tests:
+          - not_null

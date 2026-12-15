@@ -1,0 +1,11 @@
+name: nfl_dbt
+version: "1.0.0"
+profile: nfl_dbt
+model-paths: ["models"]
+
+models:
+  nfl_dbt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
