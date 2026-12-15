@@ -1,4 +1,4 @@
-"""Build fantasy.duckdb from scratch."""
+"""Running db scripts in specific order"""
 import subprocess
 import sys
 
@@ -8,8 +8,8 @@ scripts = [
     "pull_nflverse.py",
     "reload_players.py",
     "scoring.py",
-    "ol_proxy.py",      # optional but harmless
-    "matchup.py",       # optional
+    "ol_proxy.py",
+    "matchup.py",
     "rankings.py",
 ]
 
