@@ -7,3 +7,5 @@ sources:
       - name: weekly_stats
       - name: players
       - name: league_settings
+      - name: snap_counts
+      - name: player_id_map

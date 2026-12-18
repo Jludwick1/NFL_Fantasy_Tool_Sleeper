@@ -10,7 +10,7 @@ settings = con.execute("SELECT scoring_settings FROM league_settings").fetchone(
 scoring = json.loads(settings) if isinstance(settings, str) else settings
 
 # Load raw weekly stats
-stats = con.execute("SELECT player_id, season, week, stats FROM weekly_stats").df()
+stats = con.execute("SELECT player_id, season, week, stats FROM weekly_stats WHERE week >= 1 and week <= 18").df()
 stats = stats[stats["week"].between(1, 18)]
 
 # Load snap counts

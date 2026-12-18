@@ -176,7 +176,7 @@ active_ids = set(rosters.loc[rosters["status"] == "ACT", "gsis_id"].dropna())
 df = con.execute("""
     SELECT fp.player_id, p.full_name, p.position, p.team,
            fp.season, fp.week, fp.fantasy_points
-    FROM fantasy_points fp
+    FROM fct_player_fantasy_points fp
     JOIN players p ON fp.player_id = p.player_id
     WHERE fp.season IN (2023, 2024, 2025)
       AND p.position IN ('QB', 'RB', 'WR', 'TE')

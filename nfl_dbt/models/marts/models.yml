@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: fct_player_fantasy_points
+    data_tests:
+      - unique:
+          column_name: "player_id || '-' || season || '-' || week"
+    columns:
+      - name: player_id
+        data_tests:
+          - not_null
+      - name: fantasy_points
+        data_tests:
+          - not_null

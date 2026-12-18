@@ -1,0 +1,21 @@
+select
+    league_id,
+    coalesce(cast(scoring_settings->>'pass_yd' as double), 0.0) as pass_yd,
+    coalesce(cast(scoring_settings->>'pass_td' as double), 0.0) as pass_td,
+    coalesce(cast(scoring_settings->>'pass_int' as double), 0.0) as pass_int,
+    coalesce(cast(scoring_settings->>'pass_2pt' as double), 0.0) as pass_2pt,
+    coalesce(cast(scoring_settings->>'rush_yd' as double), 0.0) as rush_yd,
+    coalesce(cast(scoring_settings->>'rush_td' as double), 0.0) as rush_td,
+    coalesce(cast(scoring_settings->>'rush_2pt' as double), 0.0) as rush_2pt,
+    coalesce(cast(scoring_settings->>'rec' as double), 0.0) as rec,
+    coalesce(cast(scoring_settings->>'rec_yd' as double), 0.0) as rec_yd,
+    coalesce(cast(scoring_settings->>'rec_td' as double), 0.0) as rec_td,
+    coalesce(cast(scoring_settings->>'rec_2pt' as double), 0.0) as rec_2pt,
+    coalesce(cast(scoring_settings->>'fum_lost' as double), 0.0) as fum_lost,
+    coalesce(cast(scoring_settings->>'bonus_rush_yd_100' as double), 0.0) as bonus_rush_yd_100,
+    coalesce(cast(scoring_settings->>'bonus_rush_yd_200' as double), 0.0) as bonus_rush_yd_200,
+    coalesce(cast(scoring_settings->>'bonus_rec_yd_100' as double), 0.0) as bonus_rec_yd_100,
+    coalesce(cast(scoring_settings->>'bonus_rec_yd_200' as double), 0.0) as bonus_rec_yd_200,
+    coalesce(cast(scoring_settings->>'bonus_pass_yd_300' as double), 0.0) as bonus_pass_yd_300,
+    coalesce(cast(scoring_settings->>'bonus_pass_yd_400' as double), 0.0) as bonus_pass_yd_400
+from {{ source('raw', 'league_settings') }}
